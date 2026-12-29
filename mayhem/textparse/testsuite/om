@@ -1,0 +1,4 @@
+# TYPE foo counter
+# HELP foo Bar.
+foo_total{a="b"} 17 # {t="1"} 1 2
+# EOF

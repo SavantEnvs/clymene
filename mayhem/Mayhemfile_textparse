@@ -1,0 +1,9 @@
+project: savantenvs/clymene
+target: textparse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/textparse/testsuite
+cmds:
+  - cmd: /mayhem/textparse
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/clymene
+target: relabel
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/relabel/testsuite
+cmds:
+  - cmd: /mayhem/relabel
+    libfuzzer: true
+    timeout: 5

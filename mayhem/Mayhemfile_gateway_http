@@ -1,0 +1,9 @@
+project: savantenvs/clymene
+target: gateway_http
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gateway_http/testsuite
+cmds:
+  - cmd: /mayhem/gateway_http
+    libfuzzer: true
+    timeout: 5

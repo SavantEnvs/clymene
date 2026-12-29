@@ -1,0 +1,5 @@
+source_labels: [job]
+regex: "n(.*)"
+target_label: out
+replacement: "x-$1"
+action: replace

@@ -1,0 +1,9 @@
+project: savantenvs/clymene
+target: logql
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/logql/testsuite
+cmds:
+  - cmd: /mayhem/logql
+    libfuzzer: true
+    timeout: 5

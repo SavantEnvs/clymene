@@ -1,0 +1,8 @@
+- logfmt:
+    mapping:
+      a:
+- timestamp:
+    source: a
+    format: RFC3339
+- output:
+    source: a

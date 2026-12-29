@@ -1,0 +1,9 @@
+project: savantenvs/clymene
+target: promtail_gateway_http
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/promtail_gateway_http/testsuite
+cmds:
+  - cmd: /mayhem/promtail_gateway_http
+    libfuzzer: true
+    timeout: 5

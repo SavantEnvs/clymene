@@ -1,0 +1,1 @@
+{"batch":{"streams":{"{job=\"a\"}":{"labels":"{job=\"a\"}","entries":[{"ts":"2021-01-01T00:00:00Z","line":"hello"}]}},"bytes":5,"createdAt":"2021-01-01T00:00:00Z"},"tenantID":"t1"}

@@ -1,0 +1,4 @@
+source_labels: [__address__]
+modulus: 8
+target_label: shard
+action: hashmod

@@ -1,0 +1,12 @@
+groups:
+- name: g
+  rules:
+  - record: job:up:sum
+    expr: sum(up) by (job)
+  - alert: Down
+    expr: up == 0
+    for: 5m
+    labels:
+      severity: page
+    annotations:
+      summary: "{{ $labels.instance }} down"

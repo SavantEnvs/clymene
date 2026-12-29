@@ -1,0 +1,7 @@
+- regex:
+    expression: "^(?P<ts>\\S+) (?P<msg>.*)$"
+- json:
+    expressions:
+      a: b
+- labels:
+    a:

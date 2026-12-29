@@ -1,0 +1,9 @@
+project: savantenvs/clymene
+target: stages_config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/stages_config/testsuite
+cmds:
+  - cmd: /mayhem/stages_config
+    libfuzzer: true
+    timeout: 5
